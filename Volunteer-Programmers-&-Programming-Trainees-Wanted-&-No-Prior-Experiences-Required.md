@@ -24,6 +24,7 @@ You will gain experiences working with the following:
 <li>Google Cloud Functions
 <li>Google Cloud Datastore
 <li>Node.js
+<li>Etc.
 </ul></td></tr>
 
 <tr><td valign="top">Client-side technologies:</td><td><ul>
@@ -31,11 +32,13 @@ You will gain experiences working with the following:
 <li>CSS
 <li>JavaScript
 <li>jQuery
+<li>Etc.
 </ul></td></tr>
 
 <tr><td valign="top">Development tools:</td><td><ul>
 <li>Notepad++
 <li>Git
+<li>Etc.
 </ul></td></tr>
 
 <tr><td valign="top"></td><td></td></tr>
