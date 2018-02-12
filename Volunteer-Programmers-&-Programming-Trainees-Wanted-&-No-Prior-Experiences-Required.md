@@ -15,7 +15,7 @@ Must at least be:<ul><li>Currently in high school, or
 </td></tr>
 </table>
 
-### About your benefits
+### Expected benefits for the volunteer
 You will gain experiences working with the following:
 <table>
 
