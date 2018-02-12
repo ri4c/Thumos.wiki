@@ -79,3 +79,8 @@ You are expected to respect the following work standards:
 - Able to meet face-to-face, either in-person or via online video
 - Perform additional job-related duties and responsibilities as requested
 
+### Possible employment formats
+As our Programming Volunteers, you may choose to work for us under one of the following employment formats:
+- Virtual Unpaid Internships: Internship opportunities bridge the gap between the educational and professional worlds, making it easier to transition from academic life into a career.
+- Gap Year Volunteering: Experience meaningful learning and cultural exchange with programmers from various parts of the world
+
