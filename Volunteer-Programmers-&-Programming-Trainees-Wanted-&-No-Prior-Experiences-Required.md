@@ -86,6 +86,10 @@ As our Programming Volunteers, you may choose to work for us under one of the fo
 
 ### How to apply 
 To apply for this position, do the following steps:
-1. abc
-2. xyz
+1. If not already done, create a Gmail account.
+2. If not already done, create a WordPress account using your Gmail.
+3. If not already done, create a Facebook account using your Gmail.
+4. In the online book, [GCP 101 by Ri4C](https://ri4c.com/gcp101/), read as much of the chapter, [Chapter 26 JavaScript calling Google Cloud Functions](https://ri4c.com/gcp101-chapter-26-javascript-calling-google-cloud-functions/), as possible.
+5. Write a letter to explain where you stopped reading in Chapter 26 and why you stopped there. Optionally include several questions about what you read. Address the letter to the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/).
+6. If possible, contact him via his Facebook at [FB.com/thayerjourney](https://www.facebook.com/thayerjourney).
 
