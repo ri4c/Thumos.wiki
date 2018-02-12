@@ -93,3 +93,5 @@ To apply for this position, do the following steps:
 5. Write a letter to explain where you stopped reading in Chapter 26 and why you stopped there. Optionally include several questions about what you read. Address the letter to the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/).
 6. If possible, contact him via his Facebook at [FB.com/thayerjourney](https://www.facebook.com/thayerjourney).
 
+### All inquiries are welcome!
+Feel free to address any and all questions regarding this job description to the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/).
