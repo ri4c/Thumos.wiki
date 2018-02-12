@@ -6,7 +6,7 @@ Established since 2017, Ri4C is the first to solve several of the most puzzling 
 <tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
 <tr><td valign="top">Organization name:</td><td>Ri4C LLC</td></tr>
-<tr><td valign="top">Report to:</td><td>TGY School Administrator</td></tr>
+<tr><td valign="top">Report to:</td><td><a href="https://thumosgapyear.wordpress.com/program-administrator/">Thumos Gap Year School Administrator</a></td></tr>
 <tr><td valign="top">Work location:</td><td>Online, at home</td></tr>
 <tr><td valign="top">Online chat required:</td><td>1 hour online chat per week</td></tr>
 <tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
@@ -83,4 +83,9 @@ You are expected to respect the following work standards:
 As our Programming Volunteers, you may choose to work for us under one of the following employment formats:
 - Virtual Unpaid Internships: Internship opportunities bridge the gap between the educational and professional worlds, making it easier to transition from academic life into a career.
 - Gap Year Volunteering: Experience meaningful learning and cultural exchange with programmers from various parts of the world
+
+### How to apply 
+To apply for this position, do the following steps:
+1 abc
+2 xyz
 
