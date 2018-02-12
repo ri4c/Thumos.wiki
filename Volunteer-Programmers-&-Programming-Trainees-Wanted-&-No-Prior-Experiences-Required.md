@@ -16,7 +16,7 @@ Must at least be:<ul><li>Currently in high school, or
 </table>
 
 ### About your benefits
-You will gain experience working with the following:
+You will gain experiences working with the following:
 <table>
 
 <tr><td valign="top">Server-side technologies:</td><td><ul>
