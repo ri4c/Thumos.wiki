@@ -18,6 +18,8 @@ Must at least be:<ul><li>Currently in high school, or
 <li>Currently in college, or
 <li>Graduated from either</ul>
 </td></tr>
+
+<tr><td valign="top"></td><td></td></tr>
 </table>
 
 ### Expected benefits for the volunteer
@@ -55,3 +57,12 @@ You will gain experiences working with the following:
 
 <tr><td valign="top"></td><td></td></tr>
 </table>
+
+### Expected work standards
+- Commit to the work schedule negotiated and agreed upon
+- Report work-time for regulation and credit purposes
+- Collaborate with other members of our teams, within or outside of subject matter
+- Participate in online or offline meetings as coordinated
+- Able to meet face-to-face, either in-person or via online video
+- Perform additional job-related duties and responsibilities as requested
+
