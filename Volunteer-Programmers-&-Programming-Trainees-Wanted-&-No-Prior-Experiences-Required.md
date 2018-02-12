@@ -94,4 +94,4 @@ To apply for this position, do the following steps:
 6. If possible, contact him via his Facebook at [FB.com/thayerjourney](https://www.facebook.com/thayerjourney).
 
 ### All inquiries are welcome!
-Feel free to address any and all questions regarding this job description to the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/).
+Feel free to address all your questions regarding this job description to the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/).
