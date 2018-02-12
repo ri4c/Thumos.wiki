@@ -23,14 +23,24 @@ Must at least be:<ul><li>Currently in high school, or
 </table>
 
 ### Expected benefits for the volunteer
+You are expected to enjoy having fun of working with a global startup team. You may also have the possibility of stock options and full time employment. 
+
 While working as our Programming Volunteers, you will gain several or all of the following:
 - Web application development experience
 - Advanced knowledge of web basics (Javascript, HTML, CSS, Ajax, JSON)
 - Experience in writing clean, maintainable code
 
-You will enjoy having fun of working with a global startup team. You may also have the possibility of stock options and full time employment.
+You are expected to advance self-development as expressed by the following:
+- Desire for experience in a startup business
+- Desire to expand skills in business development and management
+- Fluent in speaking, reading, and writing in English
+- Comfort in intellectual discussion and debate
+- Ability to, or willing to learn how to, create a business/project document
+- Ability to work independently with minimal supervision
+- Ability to work in a team
+- Ability to write business letters
 
-You will gain experiences working with the following:
+You are expected to gain experiences working with several or all of the following:
 <table>
 
 <tr><td valign="top">Server-side technologies:</td><td><ul>
@@ -59,6 +69,7 @@ You will gain experiences working with the following:
 </table>
 
 ### Expected work standards
+You are expected to respect the following work standards:
 - Commit to the work schedule negotiated and agreed upon
 - Report work-time for regulation and credit purposes
 - Collaborate with other members of our teams, within or outside of subject matter
