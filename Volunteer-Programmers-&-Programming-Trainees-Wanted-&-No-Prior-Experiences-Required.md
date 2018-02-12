@@ -1,7 +1,7 @@
 ### About the company
 Established since 2017, Ri4C is the first to solve several of the most puzzling yet fundamental concepts in humanity. Through the book, [THUMOS: Adulthood, Love & Collaboration](https://www.barnesandnoble.com/w/thumos-adulthood-love-collaboration-nickantony-quach/1126273099), our first product, we cogently defined basic concepts such as adulthood and love without evasively descriptive gimmickry. Based on our copyrighted work, we are ready to build a cloud-based platform useful to all members of our humanity for every stage in their life and develop a comprehensive self-exploration system for lifespan personal development. For such a ambitious ideal, we need many programming volunteers from all corners of the world. We are willing to train even high school and college students for this challenging journey. We hope you will join us and be part of a future giant of products that are never outdated and always needed by everyone throughout their life.
 
-### About the volunteer position
+### About the position
 <table>
 <tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
@@ -23,7 +23,7 @@ Must at least be:<ul><li>Currently in high school, or
 <tr><td valign="top"></td><td></td></tr>
 </table>
 
-### Expected benefits for the volunteer
+### About the benefits
 You are expected to enjoy having fun of working with a global startup team. You may also have the possibility of stock options and full time employment. 
 
 While working as our Programming Volunteers, you will gain several or all of the following:
@@ -70,7 +70,7 @@ You are expected to gain experiences working with several or all of the followin
 <tr><td valign="top"></td><td></td></tr>
 </table>
 
-### Expected work standards
+### About the work
 You are expected to respect the following work standards:
 - Commit to the work schedule negotiated and agreed upon
 - Report work-time for regulation and credit purposes
@@ -79,7 +79,7 @@ You are expected to respect the following work standards:
 - Able to meet face-to-face, either in-person or via online video
 - Perform additional job-related duties and responsibilities as requested
 
-### Possible employment formats
+### About employment format
 As our Programming Volunteers, you may choose to work for us under one of the following employment formats:
 - Virtual Unpaid Internships: Internship opportunities bridge the gap between the educational and professional worlds, making it easier to transition from academic life into a career.
 - Gap Year Volunteering: Experience meaningful learning and cultural exchange with programmers from various parts of the world
