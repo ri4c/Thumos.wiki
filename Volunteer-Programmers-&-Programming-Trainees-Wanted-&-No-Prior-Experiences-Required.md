@@ -1,3 +1,4 @@
+### About the volunteer position
 <table>
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
 <tr><td valign="top">Organization name:</td><td>Ri4C LLC</td></tr>
@@ -12,6 +13,30 @@ Must at least be:<ul><li>Currently in high school, or
 <li>Currently in college, or
 <li>Graduated from either</ul>
 </td></tr>
-<tr><td valign="top"></td><td></td></tr>
+</table>
+
+### About your benefits
+You will gain experience working with the following:
+<table>
+
+<tr><td valign="top">Server-side technologies:</td><td><ul>
+<li>Google Cloud Platform
+<li>Google Cloud Functions
+<li>Google Cloud Datastore
+<li>Node.js
+</ul></td></tr>
+
+<tr><td valign="top">Client-side technologies:</td><td><ul>
+<li>HTML5
+<li>CSS
+<li>JavaScript
+<li>jQuery
+</ul></td></tr>
+
+<tr><td valign="top">Development tools:</td><td><ul>
+<li>Notepad++
+<li>Git
+</ul></td></tr>
+
 <tr><td valign="top"></td><td></td></tr>
 </table>
