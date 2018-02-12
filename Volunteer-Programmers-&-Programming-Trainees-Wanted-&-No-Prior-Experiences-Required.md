@@ -1,3 +1,6 @@
+### About the company
+Established since 2017, Ri4C is the first to solve several of the most puzzling yet fundamental concepts in humanity. Through the book, [THUMOS: Adulthood, Love & Collaboration](https://www.barnesandnoble.com/w/thumos-adulthood-love-collaboration-nickantony-quach/1126273099), our first product, we congently defined basic concepts such as adulthood and love without evasively descriptive gimmickry. Based on our copyrighted work, we are ready to design and develop a comprehensive self-exploration system for lifespan personal development. For this we need many programming volunteers around the world. We are willing to train high school and college students for this journey.
+
 ### About the volunteer position
 <table>
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
