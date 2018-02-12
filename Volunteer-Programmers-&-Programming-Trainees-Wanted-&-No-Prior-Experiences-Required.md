@@ -86,6 +86,6 @@ As our Programming Volunteers, you may choose to work for us under one of the fo
 
 ### How to apply 
 To apply for this position, do the following steps:
-1 abc
-2 xyz
+1. abc
+2. xyz
 
