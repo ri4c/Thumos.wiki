@@ -1,1 +1,1 @@
-Welcome to the Thumos wiki!
+# Welcome to the Thumos wiki!
