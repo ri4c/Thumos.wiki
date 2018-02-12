@@ -1,7 +1,7 @@
 # Welcome to the Thumos wiki!
 This is where Volunteer Coders from around the world come together to build a cloud-based platform useful to all members of our humanity during every stage in their life.
 
-## FAQ
+## What's New?
 * What's new here for high school students?
 * What's new here for colllege students?
 * What's new here for love seekers?
