@@ -5,16 +5,16 @@ Established since 2017, Ri4C is the first to solve several of the most puzzling 
 <table>
 <tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
-<tr><td valign="top">Organization name:</td><td>Ri4C LLC</td></tr>
+<tr><td valign="top">Organization:</td><td>Ri4C LLC</td></tr>
 <tr><td valign="top">Report to:</td><td><a href="https://thumosgapyear.wordpress.com/program-administrator/">Thumos Gap Year School Administrator</a></td></tr>
 <tr><td valign="top">Work location:</td><td>Online, at home -- anywhere with fast Internet</td></tr>
-<tr><td valign="top">Online chat required:</td><td>1 hour online chat per week</td></tr>
-<tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
+<tr><td valign="top">Chat required:</td><td>1 hour online chat per week</td></tr>
+<tr><td valign="top">Job length:</td><td>12 months minimum</td></tr>
 <tr><td valign="top">Work load:</td><td>8, 16, 24, 32 or 40 hours per week</td></tr>
 <tr><td valign="top">Success metrics:</td><td>Weekly deliverables contributing to discoveries made, processes perfected, and technology advanced</td></tr>
-<tr><td valign="top">Required experiences:</td><td>No prior experiences required</td></tr>
-<tr><td valign="top">Training availability:</td><td>Training available! Programming Volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat.</td></tr>
-<tr><td valign="top">Educational requirement:</td><td>
+<tr><td valign="top">Experiences:</td><td>No prior experiences required</td></tr>
+<tr><td valign="top">Training:</td><td>Training available! Programming Volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat.</td></tr>
+<tr><td valign="top">Education:</td><td>
 Must at least be:<ul><li>Currently in high school, or
 <li>Currently in college, or
 <li>Graduated from either</ul>
