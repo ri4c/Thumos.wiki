@@ -2,16 +2,16 @@
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
 <tr><td valign="top">Organization name:</td><td>Ri4C LLC</td></tr>
 <tr><td valign="top">Report to:</td><td>TGY School Administrator</td></tr>
-<tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
+<tr><td valign="top">Work location:</td><td>Online, at home</td></tr>
 <tr><td valign="top">Online chat required:</td><td>1 hour online chat per week</td></tr>
+<tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
 <tr><td valign="top">Required experience:</td><td>No prior experiences required</td></tr>
 <tr><td valign="top">Training availability:</td><td>Training available</td></tr>
 <tr><td valign="top">Educational requirement:</td><td>
-<ul><li>Currently in high school, or
+Must at least be:<ul><li>Currently in high school, or
 <li>Currently in college, or
 <li>Graduated from either</ul>
 </td></tr>
-<tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top"></td><td></td></tr>
 </table>
