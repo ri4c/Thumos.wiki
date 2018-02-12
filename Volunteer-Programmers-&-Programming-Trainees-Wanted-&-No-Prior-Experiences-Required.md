@@ -4,7 +4,7 @@
 <tr><td valign="top">Report to:</td><td>TGY School Administrator</td></tr>
 <tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
 <tr><td valign="top">Online chat required:</td><td>1 hour online chat per week</td></tr>
-<tr><td valign="top">Required experience:</td>No prior experiences required<td></td></tr>
+<tr><td valign="top">Required experience:</td><td>No prior experiences required</td></tr>
 <tr><td valign="top">Training availability:</td><td>Training available</td></tr>
 <tr><td valign="top">Educational requirement:</td><td>
 <ul><li>Currently in high school, or
