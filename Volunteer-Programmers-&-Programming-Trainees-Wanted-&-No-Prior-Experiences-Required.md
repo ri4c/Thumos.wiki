@@ -7,7 +7,7 @@ Established since 2017, Ri4C is the first to solve several of the most puzzling 
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
 <tr><td valign="top">Organization name:</td><td>Ri4C LLC</td></tr>
 <tr><td valign="top">Report to:</td><td><a href="https://thumosgapyear.wordpress.com/program-administrator/">Thumos Gap Year School Administrator</a></td></tr>
-<tr><td valign="top">Work location:</td><td>Online, at home</td></tr>
+<tr><td valign="top">Work location:</td><td>Online, at home -- anywhere with fast Internet</td></tr>
 <tr><td valign="top">Online chat required:</td><td>1 hour online chat per week</td></tr>
 <tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
 <tr><td valign="top">Work load:</td><td>8, 16, 24, 32 or 40 hours per week</td></tr>
