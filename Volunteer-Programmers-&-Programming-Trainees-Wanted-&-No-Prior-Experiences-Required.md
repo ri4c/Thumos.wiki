@@ -7,9 +7,9 @@
 <tr><td valign="top">Required experience:</td>No prior experiences required<td></td></tr>
 <tr><td valign="top">Training availability:</td><td>Training available</td></tr>
 <tr><td valign="top">Educational requirement:</td><td>
-- Currently in high school
-- Currently in college
-- Graduated from either
+<ul><li>Currently in high school
+<li>Currently in college
+<li>Graduated from either</ul>
 </td></tr>
 <tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top"></td><td></td></tr>
