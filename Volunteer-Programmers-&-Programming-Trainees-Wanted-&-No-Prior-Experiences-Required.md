@@ -21,6 +21,11 @@ Must at least be:<ul><li>Currently in high school, or
 </table>
 
 ### Expected benefits for the volunteer
+While working as our Programming Volunteers, you will gain several or all of the following:
+- Web application development experience
+- Advanced knowledge of web basics (Javascript, HTML, CSS, Ajax, JSON)
+- Experience in writing clean, maintainable code
+
 You will gain experiences working with the following:
 <table>
 
