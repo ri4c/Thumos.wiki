@@ -3,6 +3,7 @@ Established since 2017, Ri4C is the first to solve several of the most puzzling 
 
 ### About the volunteer position
 <table>
+<tr><td valign="top"></td><td></td></tr>
 <tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
 <tr><td valign="top">Organization name:</td><td>Ri4C LLC</td></tr>
 <tr><td valign="top">Report to:</td><td>TGY School Administrator</td></tr>
@@ -42,6 +43,7 @@ You are expected to advance self-development as expressed by the following:
 
 You are expected to gain experiences working with several or all of the following:
 <table>
+<tr><td valign="top"></td><td></td></tr>
 
 <tr><td valign="top">Server-side technologies:</td><td><ul>
 <li>Google Cloud Platform
