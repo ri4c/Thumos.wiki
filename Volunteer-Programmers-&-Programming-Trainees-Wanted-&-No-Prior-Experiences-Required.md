@@ -26,6 +26,8 @@ While working as our Programming Volunteers, you will gain several or all of the
 - Advanced knowledge of web basics (Javascript, HTML, CSS, Ajax, JSON)
 - Experience in writing clean, maintainable code
 
+You will enjoy having fun of working with a global startup team. You may also have the possibility of stock options and full time employment.
+
 You will gain experiences working with the following:
 <table>
 
