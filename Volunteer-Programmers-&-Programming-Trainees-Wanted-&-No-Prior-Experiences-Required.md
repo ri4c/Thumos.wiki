@@ -7,7 +7,7 @@
 <tr><td valign="top">Online chat required:</td><td>1 hour online chat per week</td></tr>
 <tr><td valign="top">Length of service:</td><td>12 months minimum</td></tr>
 <tr><td valign="top">Work load:</td><td>8, 16, 24, 32 or 40 hours per week</td></tr>
-<tr><td valign="top">Required experience:</td><td>No prior experiences required</td></tr>
+<tr><td valign="top">Required experiences:</td><td>No prior experiences required</td></tr>
 <tr><td valign="top">Training availability:</td><td>Training available! Programming Volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat.</td></tr>
 <tr><td valign="top">Educational requirement:</td><td>
 Must at least be:<ul><li>Currently in high school, or
