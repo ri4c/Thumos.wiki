@@ -1,10 +1,10 @@
 ### About the company
-Established since 2017, Ri4C is the first to solve several of the most puzzling yet fundamental concepts in humanity. Through the book, [THUMOS: Adulthood, Love & Collaboration](https://www.barnesandnoble.com/w/thumos-adulthood-love-collaboration-nickantony-quach/1126273099), our first product, we cogently defined basic concepts such as adulthood and love without evasively descriptive gimmickry. Based on our copyrighted work, we are ready to build a cloud-based platform useful to all members of our humanity for every stage in their life and develop a comprehensive self-exploration system for lifespan personal development. For such a ambitious ideal, we need many programming volunteers from all corners of the world. We are willing to train even high school and college students for this challenging journey. We hope you will join us and be part of a future giant of products that are never outdated and always needed by everyone throughout their life.
+Established since 2017, Ri4C is the first to solve several of the most puzzling yet fundamental concepts in humanity. Through the book, [THUMOS: Adulthood, Love & Collaboration](https://www.barnesandnoble.com/w/thumos-adulthood-love-collaboration-nickantony-quach/1126273099), our first product, we cogently defined basic concepts such as adulthood and love without evasively descriptive gimmickry. We are ready to tell a bigger story, yours! That's why we're looking for volunteers who want to tell us of their stories.
 
 ### About the position
 <table>
 <tr><td valign="top"></td><td></td></tr>
-<tr><td valign="top">Position title:</td><td>Cloud Programming Volunteer</td></tr>
+<tr><td valign="top">Position title:</td><td>Volunteer Storyteller</td></tr>
 <tr><td valign="top">Organization:</td><td>Ri4C LLC</td></tr>
 <tr><td valign="top">Report to:</td><td><a href="https://thumosgapyear.wordpress.com/program-administrator/">Thumos Gap Year School Administrator</a></td></tr>
 <tr><td valign="top">Work location:</td><td>Online, at home -- anywhere with fast Internet</td></tr>
