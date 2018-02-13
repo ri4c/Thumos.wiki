@@ -1,5 +1,5 @@
 # Welcome to the Thumos wiki!
-This is where Volunteer Coders from around the world come together to build a cloud-based platform useful to all members of our humanity during every stage in their life.
+This is where volunteers from around the world come together to build a platform useful to all members of our humanity during every stage in their life.
 
 ## What's New?
 * [What's new here for senior-citizens?](https://github.com/ri4c/Thumos/wiki/Senior-Citizens)
