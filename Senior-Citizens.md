@@ -1,7 +1,5 @@
-### New Stories
-- (Coming soon!)
-
 ### New Opportunities
+- [Volunteer Storytellers & Writers Wanted | No Prior Experiences Required!](https://github.com/ri4c/Thumos/wiki/Volunteer-Storytellers-&-Writers-Wanted-%7C-No-Prior-Experiences-Required!)
 - [Volunteer Programmers & Programming Trainees Wanted -- No Prior Experiences Required!](https://github.com/ri4c/Thumos/wiki/Volunteer-Programmers-&-Programming-Trainees-Wanted-&-No-Prior-Experiences-Required)
 
 ### New Books
