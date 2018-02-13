@@ -1,3 +1,6 @@
+### New Stories
+- More than 18 years old but don't feel like an adult yet?
+
 ### New Opportunities
 - [Volunteer Programmers & Programming Trainees Wanted -- No Prior Experiences Required!](https://github.com/ri4c/Thumos/wiki/Volunteer-Programmers-&-Programming-Trainees-Wanted-&-No-Prior-Experiences-Required)
 
