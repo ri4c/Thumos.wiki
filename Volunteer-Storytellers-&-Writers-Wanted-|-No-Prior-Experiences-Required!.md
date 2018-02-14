@@ -34,10 +34,8 @@ You are expected to respect the following work standards:
 
 ### How to apply 
 To apply for this position, do the following steps:
-1. If not already done, create a Gmail account.
-2. If not already done, create a WordPress account using your Gmail.
-3. If not already done, create a Facebook account using your Gmail.
-6. If possible, contact him via his Facebook at [FB.com/thayerjourney](https://www.facebook.com/thayerjourney).
+1. If possible, contact the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/) for an interview appointment.
+2. If possible, contact him via his Facebook at [FB.com/thayerjourney](https://www.facebook.com/thayerjourney).
 
 ### All inquiries are welcome!
 Feel free to address all your questions regarding this job description to the [Thumos Gap Year School Administrator](https://thumosgapyear.wordpress.com/program-administrator/).
