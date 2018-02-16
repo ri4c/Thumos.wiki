@@ -6,4 +6,4 @@
 - [+ThumosLove](https://plus.google.com/communities/107287527459411183606)
 
 ### Coming Soon
-- [Thumos Cloud Web App](https://tc.ri4c.com/ TC.Ri4C.com)
+- [Thumos Cloud Web App](https://tc.ri4c.com/ "TC.Ri4C.com")
